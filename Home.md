@@ -9,7 +9,7 @@ A horizontal rule was added above.`how about some code?`
 * two
 * three  
 
-## [test](testttt)
+## [test](test)
 
 
 [ref] test
